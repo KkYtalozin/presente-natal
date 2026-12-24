@@ -1,0 +1,120 @@
+:root {
+  --green: #173d31;
+  --deep: #102b23;
+  --cream: #f8f1e6;
+  --paper: #fffaf1;
+  --red: #a83c43;
+  --gold: #d7b878;
+  --ink: #26352d;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+}
+.lights {
+  height: 7px;
+  background: repeating-linear-gradient(90deg, #d8b56d 0 8px, transparent 8px 28px, #a83c43 28px 36px, transparent 36px 56px);
+}
+.topbar {
+  display: flex; justify-content: space-between; gap: 12px;
+  padding: 17px 7%; color: #f7e8c8; background: var(--deep);
+  font-size: .72rem; letter-spacing: .12em; text-transform: uppercase;
+}
+.hero {
+  min-height: 690px; padding: 100px 22px 55px; text-align: center;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: var(--cream); background:
+  radial-gradient(ellipse at 50% 35%, rgba(215,184,120,.13), transparent 42%),
+  linear-gradient(145deg, #1b4939, #102b23 75%);
+  position: relative; overflow: hidden;
+}
+.hero:before, .hero:after {
+  content: "✦"; position: absolute; color: rgba(215,184,120,.4); font-size: 2rem;
+}
+.hero:before { top: 19%; left: 13%; }
+.hero:after { right: 14%; bottom: 20%; font-size: 1.4rem; }
+.eyebrow { color: var(--gold); font-size: .7rem; font-weight: 700; letter-spacing: .2em; }
+.ornament { color: var(--gold); font-size: 2.4rem; margin: 24px 0 12px; }
+h1, h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 600; }
+.hero h1 { font-size: clamp(3.5rem, 10vw, 6.8rem); line-height: .98; margin: 0; }
+.hero h1 em { color: #e6c98f; font-weight: 500; }
+.hero p { max-width: 390px; color: #e6e1d5; line-height: 1.8; margin: 25px 0 30px; }
+.open-button {
+  border: 1px solid var(--gold); background: var(--gold); color: var(--deep);
+  border-radius: 99px; padding: 15px 25px; font: 700 .9rem "DM Sans", sans-serif;
+  cursor: pointer; transition: .2s;
+}
+.open-button:hover { transform: translateY(-3px); background: #ecd6a9; }
+.open-button span { margin-left: 9px; }
+.scroll-note { position: absolute; bottom: 25px; color: #d9d0bd; font-size: .75rem; letter-spacing: .1em; }
+.scroll-note span { display: block; margin-top: 8px; font-size: 1.2rem; }
+.intro { max-width: 760px; margin: auto; padding: 110px 24px 75px; text-align: center; }
+.intro h2, .section-heading h2, .letter h2, .flowers h2 { font-size: clamp(2.2rem, 6vw, 3.5rem); line-height: 1.1; margin: 17px 0; }
+.body-copy { max-width: 590px; margin: 22px auto 0; color: #667168; line-height: 1.9; }
+.memories { padding: 55px 7% 100px; background: #f0e7d9; }
+.section-heading { text-align: center; margin-bottom: 38px; }
+.section-heading p:last-child { color: #6f776f; }
+.photo-grid { max-width: 1000px; margin: auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.photo { margin: 0; padding: 10px 10px 15px; background: var(--paper); box-shadow: 0 8px 25px #49351b12; transform: rotate(-1deg); }
+.photo:nth-child(even) { transform: rotate(1deg); }
+.photo img { width: 100%; height: 300px; display: block; object-fit: contain; }
+.photo-large { grid-row: span 2; }
+.photo-large img { height: 620px; }
+.photo-wide { grid-column: span 2; }
+.photo-wide img { height: 360px; object-position: center 35%; }
+figcaption { padding: 12px 5px 0; color: #687168; font-family: "Playfair Display", Georgia, serif; font-style: italic; text-align: center; }
+.flowers { display: flex; align-items: center; gap: 7%; max-width: 900px; margin: auto; padding: 100px 25px; }
+.flowers img { width: 44%; max-height: 410px; object-fit: cover; border-radius: 180px 180px 8px 8px; }
+.flowers h2 { color: var(--green); }
+.letter { padding: 80px 20px; background: var(--green); }
+.letter-card { max-width: 680px; margin: auto; padding: clamp(30px, 7vw, 65px); text-align: center; background: var(--paper); border: 1px solid #d8c59f; outline: 1px solid #d8c59f; outline-offset: 8px; }
+.letter-icon { font-size: 2rem; color: var(--red); margin-bottom: 18px; }
+.letter h2 { color: var(--green); }
+.letter-text { color: #59645b; line-height: 2; font-size: 1rem; white-space: pre-line; }
+.signature { margin-top: 35px; color: #687168; font-family: "Playfair Display", Georgia, serif; font-style: italic; }
+.signature span { color: var(--red); }
+footer { padding: 75px 20px 35px; text-align: center; color: var(--cream); background: var(--deep); }
+.footer-star { color: var(--gold); font-size: 1.8rem; }
+footer h2 { font-size: 2.7rem; margin: 12px 0; }
+footer p { color: #d5d3c9; }
+footer small { display: block; margin-top: 50px; color: #9eaa9f; font-size: .7rem; letter-spacing: .08em; }
+.reveal { opacity: 0; transform: translateY(25px); transition: opacity .8s ease, transform .8s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+@media (max-width: 650px) {
+  .hero { min-height: 620px; }
+  .topbar { font-size: .58rem; }
+  .memories { padding-left: 5%; padding-right: 5%; }
+  .photo-grid { gap: 11px; }
+  .photo { padding: 7px 7px 12px; }
+  .photo img { height: 210px; }
+  .photo-large img { height: 431px; }
+  .photo-wide img { height: 230px; }
+  figcaption { font-size: .8rem; }
+  .flowers { flex-direction: column; text-align: center; padding: 75px 25px; }
+  .flowers img { width: 80%; max-height: 360px; }
+}
+
+
+.letter-text { text-align: left; }
+.proposal { padding: 90px 20px; background: #f0e7d9; }
+.proposal-card {
+  max-width: 720px; margin: auto; padding: clamp(30px, 7vw, 65px);
+  text-align: center; background: var(--paper); border-radius: 8px;
+  box-shadow: 0 15px 45px #49351b18; border: 1px solid #e4d4b6;
+}
+.proposal-heart { color: var(--red); font-size: 3rem; line-height: 1; margin-bottom: 18px; }
+.proposal h2 { color: var(--green); font-size: clamp(2.1rem, 6vw, 3.4rem); line-height: 1.15; margin: 18px 0; }
+.proposal-subtitle { color: #7a6251; font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 1.2rem; }
+.proposal-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.proposal-actions button {
+  border-radius: 99px; padding: 14px 25px; font: 700 .9rem "DM Sans", sans-serif;
+  cursor: pointer; transition: transform .2s, background .2s;
+}
+.proposal-actions button:hover { transform: translateY(-3px); }
+.yes-button { border: 1px solid var(--red); background: var(--red); color: white; }
+.think-button { border: 1px solid #cbbda8; background: transparent; color: #675d51; }
+.proposal-response { min-height: 28px; margin: 22px 0 0; color: var(--red); font-weight: 700; line-height: 1.6; }

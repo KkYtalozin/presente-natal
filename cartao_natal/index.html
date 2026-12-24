@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173d31">
+  <title>Um presente de Natal ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="lights" aria-hidden="true"></div>
+  <header class="topbar">
+    <span>✦ feito com carinho ✦</span>
+    <span>24 de dezembro</span>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="eyebrow">UM PRESENTE SÓ SEU</div>
+      <div class="ornament">❄</div>
+      <h1>Feliz Natal,<br><em>meu bem.</em></h1>
+      <p>Preparei uma pequena surpresa para alguém muito especial.</p>
+      <button class="open-button" id="openButton">Abrir meu presente <span>♡</span></button>
+      <div class="scroll-note">desça para descobrir <span>↓</span></div>
+    </section>
+
+    <section class="intro reveal" id="mensagem">
+      <p class="eyebrow">UM NATAL MAIS ESPECIAL</p>
+      <h2>O melhor presente<br>é ter você por perto.</h2>
+      <p class="body-copy">Entre tantos momentos do ano, alguns ficam guardados com ainda mais carinho. Separei alguns dos nossos para lembrar o quanto você é importante para mim.</p>
+    </section>
+
+    <section class="memories reveal" id="lembrancas">
+      <div class="section-heading">
+        <p class="eyebrow">PEQUENOS GRANDES MOMENTOS</p>
+        <h2>Nossas lembranças 📸</h2>
+        <p>Alguns registros que eu gosto de guardar.</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="photo photo-large">
+          <img src="assets/beijo.webp" alt="Um beijo carinhoso">
+          <figcaption>Um carinho que vale por mil palavras.</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/eu-e-ela.webp" alt="Nós dois juntos">
+          <figcaption>Nós dois. ❤️</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/melhor-foto.webp" alt="Uma foto nossa">
+          <figcaption>Uma das minhas favoritas.</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/escola.webp" alt="Uma lembrança especial">
+          <figcaption>Mais uma lembrança para guardar.</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/amo-ela.webp" alt="Uma selfie nossa">
+          <figcaption>Gosto muito desse registro.</figcaption>
+        </figure>
+        <figure class="photo photo-wide">
+          <img src="assets/cabelo-lindo.webp" alt="Uma foto especial">
+          <figcaption>Até os detalhes simples me fazem lembrar de você.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="flowers reveal">
+      <img src="assets/flores.webp" alt="Buquê de flores">
+      <div>
+        <p class="eyebrow">SEU BUQUÊ DE FLORES</p>
+        <h2>Você merece muito meu amor pois eu te amo.</h2>
+      </div>
+    </section>
+
+    <section class="letter reveal" id="carta">
+      <div class="letter-card">
+        <div class="letter-icon">✉</div>
+        <p class="eyebrow">UMA CARTINHA</p>
+        <h2>Quero te dizer uma coisa...</h2>
+        <p class="letter-text" id="letterText">Queria que você soubesse o quanto eu te amo, meu amor. Mesmo não estando mais juntos, estou aqui fazendo esse texto para você. Tenho medo de você não ler ele todo, mas saiba que foi escrito de coração.
+
+Você me mudou muito como pessoa, meu bem, e estou aqui escrevendo para me expressar. Tive que pegar essas fotos dos nossos destaques só para mostrar nossos momentos fofos juntos. Estive guardando isso para mandar no dia 24 ou 25, ainda não sei.
+
+Mas, amor, eu te amoooo muitooo! Você é superengraçada, tem um sorriso que, só de ver, faz meu coração bater mais forte. Só de conversar com você, me sinto muito mais feliz. Você sempre muda meu dia, é literalmente meu sol.
+
+Eu faria muita coisa por você. Queria te dar um presente muitooo melhor, pois a Anna Brenda merece só as coisas boas, só o melhor. Você merece tudo, amor. É uma pessoa muito inteligente, engraçada e cheirosa (bota cheirosa nisso!).
+
+Eu amo muito você e quero te desejar um Feliz Natal. Saiba que sempre estarei aqui por você. Você é meu bemzinho, minha mulher querida.
+
+Estou só no aguardo de você me aceitar como namorado de novo para eu poder dizer que este texto é para minha namorada. Ficarei no aguardo... Aliás, o texto já é um presente de Natal, mas, se quiser, olha logo aqui embaixo. ❤️</p>
+        <p class="signature">Com todo meu carinho, <span>Italo Feitosa.</span></p>
+      </div>
+    </section>
+
+    <section class="proposal reveal" id="pergunta">
+      <div class="proposal-card">
+        <div class="proposal-heart">♡</div>
+        <p class="eyebrow">ANTES DE IR...</p>
+        <h2>Anna Brenda, aceita Italo Feitosa como seu namorado?</h2>
+        <p class="proposal-subtitle">Aceita namorar comigo? ❤️</p>
+        <div class="proposal-actions">
+          <button class="yes-button" id="yesButton">SIM! ❤️</button>
+          <button class="think-button" id="thinkButton">Vou pensar 🥺</button>
+        </div>
+        <p class="proposal-response" id="proposalResponse" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-star">✦</div>
+      <h2>Feliz Natal! ❤️</h2>
+      <p>Com carinho, Italo.</p>
+      <small>Feito especialmente para você · 2026</small>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

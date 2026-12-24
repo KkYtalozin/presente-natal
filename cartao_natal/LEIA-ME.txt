@@ -1,0 +1,17 @@
+CARTAO DE NATAL - COMO ABRIR
+
+1. Extraia o arquivo ZIP.
+2. Abra a pasta cartao_natal no VS Code.
+3. Abra o arquivo index.html no navegador (ou use a extensao Live Server).
+
+ONDE PERSONALIZAR
+- index.html: altere os textos, a cartinha, as legendas e a pergunta final.
+- style.css: altere cores, fontes, espacamentos e aparencia.
+- script.js: altere o que acontece quando ela clica nas respostas.
+- assets/: ficam as 7 fotos que voce enviou.
+
+A carta foi revisada na pontuacao e na ortografia, mantendo o jeito carinhoso e as expressoes pessoais do texto original.
+
+DICA
+Antes de enviar para a pessoa, abra index.html no celular e no computador para conferir.
+O site funciona localmente sem pagar hospedagem. Para compartilhar um link publico, voce pode publicar gratuitamente em servicos como GitHub Pages ou Netlify.
